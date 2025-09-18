@@ -1,1 +1,50 @@
-/* You can add global styles to this file, and also import other style files */
+@font-face {
+  font-family: 'Pointless';
+  src: url('assets/fonts/Pointless.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+    font-family: 'gontserrat-light';
+    src: url("assets/fonts/Gontserrat-Light.ttf");
+    margin: 0;
+}
+@font-face {
+    font-family: 'gontserrat-light-italic';
+    src: url("assets/fonts/Gontserrat-LightItalic.ttf");
+    margin: 0;
+}
+@font-face {
+    font-family: 'gontserrat-bold';
+    src: url("assets/fonts/Gontserrat-Bold.ttf");
+    margin: 0;
+}
+@font-face {
+    font-family: 'gontserrat-extra-bold';
+    src: url("assets/fonts/Gontserrat-ExtraBold.ttf");
+    margin: 0;
+}
+@font-face {
+    font-family: 'gontserrat-bold-italic';
+    src: url("assets/fonts/Gontserrat-BoldItalic.ttf");
+    margin: 0;
+}
+
+.font-pointless{
+    font-family: 'Pointless';
+}
+
+.corners-blunt-10{
+    --notchSize: 10px;
+    clip-path: 
+    polygon(
+        0% var(--notchSize),                    /*top left*/
+        var(--notchSize) 0%,                    /*top left*/
+        calc(100% - var(--notchSize)) 0%,       /*top right*/
+        100% var(--notchSize),                  /*top right*/
+        100% calc(100% - var(--notchSize)),     /*bottom left*/ 
+        calc(100% - var(--notchSize)) 100%,     /*bottom left*/
+        var(--notchSize) 100%,                  /*bottom right*/
+        0% calc(100% - var(--notchSize))        /*bottom right*/
+    );
+}
