@@ -34,6 +34,10 @@
     font-family: 'Pointless';
 }
 
+.font-gont-bold{
+    font-family: 'gontserrat-bold';
+}
+
 .corners-blunt-10{
     --notchSize: 10px;
     clip-path: 
@@ -48,3 +52,21 @@
         0% calc(100% - var(--notchSize))        /*bottom right*/
     );
 }
+
+// .corners-blunt-10-right{
+//     --notchTopLeftSize: 0px;
+//     --notchTopRightSize: 10px;
+//     --notchBottomLeftSize: 10px;
+//     --notchBottomRightSize: 0px; 
+//     clip-path: 
+//     polygon(
+//         0% var(--notchTopLeftSize),                    /*top left*/
+//         var(--notchTopLeftSize) 0%,                    /*top left*/
+//         calc(100% - var(--notchTopRightSize)) 0%,       /*top right*/
+//         100% var(--notchTopRightSize),                  /*top right*/
+//         100% calc(100% - var(--notchBottomLeftSize)),     /*bottom left*/ 
+//         calc(100% - var(--notchBottomLeftSize)) 100%,     /*bottom left*/
+//         var(--notchBottomRightSize) 100%,                  /*bottom right*/
+//         0% calc(100% - var(--notchBottomRightSize))        /*bottom right*/
+//     );
+// }

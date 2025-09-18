@@ -29,10 +29,26 @@ export class HeaderComponent {
   }
 
   goHome(){
+    this.styleService.menuBtns.filter(btn => btn.isOnPage == true).forEach(btn => {
+      btn.isOnPage = false;
+      btn.classes = ["btn"];
+    });
+    this.styleService.menuBtns.filter(btn => btn.path == "/").forEach(btn => {
+      btn.isOnPage = true;
+      btn.classes = ["btn", "selected"];
+    });
     this.router.navigate(['/']);
   }
 
   goToProfilePage(){
+    this.styleService.menuBtns.filter(btn => btn.isOnPage == true).forEach(btn => {
+      btn.isOnPage = false;
+      btn.classes = ["btn"];
+    });
+    this.styleService.menuBtns.filter(btn => btn.path == "/profile").forEach(btn => {
+      btn.isOnPage = true;
+      btn.classes = ["btn", "selected"];
+    });
     this.router.navigate(['/profile']);
   }
 }

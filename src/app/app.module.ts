@@ -6,9 +6,10 @@ import { AppComponent } from './app.component';
 import { SideBarComponent } from './components/side-bar/side-bar.component';
 import { HeaderComponent } from './components/header/header.component';
 import { BodyComponent } from './components/body/body.component';
-import { ProfileComponent } from './components/profile/profile.component';
-import { HomeComponent } from './components/home/home.component';
-import { CompanyComponent } from './components/company/company.component';
+import { VehiclePageComponent } from './components/vehicle-page/vehicle-page.component';
+import { CompanyPageComponent } from './components/company-page/company-page.component';
+import { HomePageComponent } from './components/home-page/home-page.component';
+import { ProfilePageComponent } from './components/profile-page/profile-page.component';
 
 @NgModule({
   declarations: [
@@ -16,9 +17,10 @@ import { CompanyComponent } from './components/company/company.component';
     SideBarComponent,
     HeaderComponent,
     BodyComponent,
-    ProfileComponent,
-    HomeComponent,
-    CompanyComponent
+    VehiclePageComponent,
+    CompanyPageComponent,
+    HomePageComponent,
+    ProfilePageComponent,
   ],
   imports: [
     BrowserModule,

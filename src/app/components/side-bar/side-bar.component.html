@@ -1,3 +1,5 @@
 <div class="side-bar" [ngStyle]="styleService.sidebar">
-    
+    <div *ngFor="let btn of styleService.menuBtns" class="btn" [ngClass]="btn.classes" (click)="goTo(btn)">
+        <h3 class="font-gont-bold">{{btn.value}}</h3>
+    </div>
 </div>
